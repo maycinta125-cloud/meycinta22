@@ -1,0 +1,8 @@
+{
+  "name": "Copy of FOOD MC",
+  "description": "Aplikasi pesan antar makanan yang menghubungkan Anda dengan UMKM lokal terbaik. Jelajahi menu, pesan dengan mudah, dan nikmati hidangan favorit Anda diantar langsung ke pintu Anda.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
